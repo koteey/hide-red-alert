@@ -1,0 +1,21 @@
+{
+    "id": "hide-red-alert",
+    "name": "Hide Red Alert",
+    "description": "Удаляет банер \"Не прошла оплата за Плюс\" из интерфейса.",
+    "version": "1.0.0",
+    "author": "kote <3",
+    "type": "script",
+    "image": "Assets/image.png",
+    "banner": "Assets/banner.png",
+    "libraryLogo": "",
+    "css": "script.css",
+    "script": "script.js",
+    "tags": [
+        "ui",
+        "tweaks"
+    ],
+    "dependencies": [],
+    "allowedUrls": [],
+    "supportedVersions": [],
+    "installSource": "local"
+}

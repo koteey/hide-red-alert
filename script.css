@@ -1,0 +1,6 @@
+/* На случай если селектор не сработает — скрываем по классу */
+[data-test-id="RED_ALERT"],
+.RedAlert_wrapper__rGvGN {
+    display: none !important;
+}
+/*$vite$:1*/
